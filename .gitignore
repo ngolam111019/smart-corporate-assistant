@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Database (Docker volumes)
+pgdata/
+
+# Environment Variables (BẢO MẬT: TUYỆT ĐỐI KHÔNG PUSH LÊN GITHUB)
+.env
+.env.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo

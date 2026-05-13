@@ -1,0 +1,1 @@
+Đây là một ví dụ về tài liệu nội bộ công ty. Công ty yêu cầu nhân viên phải đến đúng giờ vào lúc 8h sáng. Nếu đi trễ quá 3 lần trong tháng sẽ bị trừ lương. Ngoài ra, công ty cũng có chính sách hỗ trợ tiền ăn trưa là 50k/ngày.

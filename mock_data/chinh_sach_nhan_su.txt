@@ -1,0 +1,3 @@
+Dự án Smart Corporate Assistant được khởi tạo vào tháng 5. Mục tiêu chính là hỗ trợ nhân viên giải đáp các thắc mắc về nội quy.
+Công ty quy định thời gian làm việc từ 8h00 sáng đến 17h00 chiều. Nhân viên được nghỉ trưa 1 tiếng từ 12h00 đến 13h00. Nếu nhân viên làm thêm giờ vào cuối tuần, hệ số lương sẽ được tính là 1.5.
+Về chính sách bảo hiểm, nhân viên chính thức được tham gia BHXH, BHYT đầy đủ theo quy định của pháp luật. Thời gian thử việc đối với kỹ sư là 2 tháng, hưởng 85% lương cơ bản.

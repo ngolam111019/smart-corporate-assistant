@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic-settings
+llama-index-core
+llama-index-readers-file
+llama-index-vector-stores-postgres
+llama-index-embeddings-gemini
+llama-index-llms-gemini
+psycopg2-binary
+sqlalchemy
+pymupdf
+python-docx
